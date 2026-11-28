@@ -1,0 +1,16 @@
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Tabletop RPG Campaign Manager Project\bin\Debug\net5.0\Tabletop RPG Campaign Manager Project.exe
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Tabletop RPG Campaign Manager Project\bin\Debug\net5.0\Tabletop RPG Campaign Manager Project.deps.json
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Tabletop RPG Campaign Manager Project\bin\Debug\net5.0\Tabletop RPG Campaign Manager Project.runtimeconfig.json
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Tabletop RPG Campaign Manager Project\bin\Debug\net5.0\Tabletop RPG Campaign Manager Project.runtimeconfig.dev.json
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Tabletop RPG Campaign Manager Project\bin\Debug\net5.0\Tabletop RPG Campaign Manager Project.dll
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Tabletop RPG Campaign Manager Project\bin\Debug\net5.0\ref\Tabletop RPG Campaign Manager Project.dll
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Tabletop RPG Campaign Manager Project\bin\Debug\net5.0\Tabletop RPG Campaign Manager Project.pdb
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Tabletop RPG Campaign Manager Project\obj\Debug\net5.0\Tabletop RPG Campaign Manager Project.csproj.AssemblyReference.cache
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Tabletop RPG Campaign Manager Project\obj\Debug\net5.0\Tabletop RPG Campaign Manager Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Tabletop RPG Campaign Manager Project\obj\Debug\net5.0\Tabletop RPG Campaign Manager Project.AssemblyInfoInputs.cache
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Tabletop RPG Campaign Manager Project\obj\Debug\net5.0\Tabletop RPG Campaign Manager Project.AssemblyInfo.cs
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Tabletop RPG Campaign Manager Project\obj\Debug\net5.0\Tabletop RPG Campaign Manager Project.csproj.CoreCompileInputs.cache
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Tabletop RPG Campaign Manager Project\obj\Debug\net5.0\Tabletop RPG Campaign Manager Project.dll
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Tabletop RPG Campaign Manager Project\obj\Debug\net5.0\ref\Tabletop RPG Campaign Manager Project.dll
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Tabletop RPG Campaign Manager Project\obj\Debug\net5.0\Tabletop RPG Campaign Manager Project.pdb
+C:\Users\jacob\OneDrive\Visual Studio C# Files\Tabletop RPG Campaign Manager Project\obj\Debug\net5.0\Tabletop RPG Campaign Manager Project.genruntimeconfig.cache
