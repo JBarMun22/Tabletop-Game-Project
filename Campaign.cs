@@ -9,9 +9,8 @@ public class Campaign
     public List<CampaignMember> CampaignMembers { get; private set; }
     public List<Quest> Quests { get; private set; }
 
-    public Campaign(int campID, string campname, string desc, string setting)
+    public Campaign(string campname, string desc, string setting)
     {
-        CampaignID = campID;
         CampaignName = campname;
         Description = desc;
         Setting = setting;

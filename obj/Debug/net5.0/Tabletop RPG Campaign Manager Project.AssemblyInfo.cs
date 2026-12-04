@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Tabletop RPG Campaign Manager Project")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e73cbfc8907e3e06517b167d62eb373e39b0d771")]
 [assembly: System.Reflection.AssemblyProductAttribute("Tabletop RPG Campaign Manager Project")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Tabletop RPG Campaign Manager Project")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

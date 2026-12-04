@@ -5,6 +5,7 @@ public abstract class CampaignMember
     public string CharacterName { get; set; }
     public int Level { get; set; }
     public string Description { get; set; }
+    public string CharacterType { get; set; }
 
     public CampaignMember(int charID, int campID, string charname, int level, string desc)
     {
@@ -21,7 +22,8 @@ public abstract class CampaignMember
         + "Campaign ID: " + CampaignID + "\n"
         + "Character Name: " + CharacterName + "\n"
         + "Level: " + Level + "\n"
-        + "Description: " + Description;
+        + "Description: " + Description + "\n"
+        + "Character Type: " + CharacterType;
     }
 
     public override string ToString()

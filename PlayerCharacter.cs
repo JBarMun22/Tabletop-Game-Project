@@ -5,6 +5,7 @@ public class PlayerCharacter : CampaignMember
     public PlayerCharacter(int charID, int campID, string charname, int level, string desc, int? pID)
     : base(charID, campID, charname, level, desc)
     {
+        CharacterType = "Player Character";
         PlayerID = pID;
     }
 

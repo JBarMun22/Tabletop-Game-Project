@@ -6,6 +6,7 @@ public class NPC : CampaignMember
     public NPC(int charID, int campID, string charname, int level, string desc, string occup, string dispos)
     : base(charID, campID, charname, level, desc)
     {
+        CharacterType = "NPC";
         Occupation = occup;
         Disposition = dispos;
     }
